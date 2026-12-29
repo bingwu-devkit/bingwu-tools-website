@@ -78,6 +78,15 @@
       "category": "utilities",
       "tags": ["免费", "临时邮箱", "隐私"],
       "keywords": ["tempmail", "一次性邮箱", "验证码", "收邮件"]
+    },
+    {
+      "id": "cli-url",
+      "name": "草料网址二维码生成器",
+      "url": "https://cli.im/url",
+      "description": "将网址转为静态二维码，支持自定义样式和高清下载。",
+      "category": "utilities",
+      "tags": ["免费", "二维码", "网址"],
+      "keywords": ["草料", "链接转二维码", "扫码", "qr code", "qrcode", "cli.im"]
     }
   ]
 }
