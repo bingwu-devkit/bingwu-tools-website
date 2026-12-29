@@ -72,12 +72,12 @@
     },
     {
       "id": "temp-mail",
-      "name": "Temp Mail",
-      "url": "https://temp-mail.org/zh/",
-      "description": "自动生成临时邮箱地址，快速接收验证码和测试邮件。",
+      "name": "Boomlify 临时邮箱",
+      "url": "https://boomlify.com/zh/temp-mail-instant",
+      "description": "无需注册即可生成有效期为 48 小时的临时邮箱，接收验证码和测试邮件。",
       "category": "utilities",
       "tags": ["免费", "临时邮箱", "隐私"],
-      "keywords": ["tempmail", "一次性邮箱", "验证码", "收邮件"]
+      "keywords": ["temp mail", "tempmail", "一次性邮箱", "验证码", "收邮件"]
     },
     {
       "id": "cli-url",
