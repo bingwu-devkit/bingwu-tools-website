@@ -87,6 +87,15 @@
       "category": "utilities",
       "tags": ["免费", "二维码", "网址"],
       "keywords": ["草料", "链接转二维码", "扫码", "qr code", "qrcode", "cli.im"]
+    },
+    {
+      "id": "snapdrop",
+      "name": "Snapdrop",
+      "url": "https://drop.ioiox.com/",
+      "description": "无需注册，在同一局域网的设备上打开网页即可互传文件和文本。",
+      "category": "utilities",
+      "tags": ["开源", "文件传输", "局域网"],
+      "keywords": ["ioiox", "跨设备", "文件共享", "快传", "P2P", "AirDrop"]
     }
   ]
 }
